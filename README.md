@@ -1,8 +1,8 @@
-# Building a 124M LLM from Scratch 🚀
+# Building a 124M LLM from Scratch 
 
 Learn to build and train a language model (same size as GPT-2 Small) on a free GPU.
 
-## 🎯 SPECIFICATIONS
+## SPECIFICATIONS
 
 - **124M parameter transformer model** (GPT-2 Small size)
 - Complete architecture: RoPE, Flash Attention, 12 transformer layers
@@ -11,8 +11,6 @@ Learn to build and train a language model (same size as GPT-2 Small) on a free G
 - **Total cost: $0** (runs on Google Colab free tier)
 
 ## 📊 Results
-
-After training (~1.5-2 hours), your model will:
 
 ✅ Generate grammatically correct English  
 ✅ Show it learned language patterns  
