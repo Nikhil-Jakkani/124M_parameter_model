@@ -18,14 +18,14 @@ Learn to build and train a language model (same size as GPT-2 Small) on a free G
 
 ## 📖 Structure
 ```
-Part 1: Architecture (2-3 hours)
+Part 1: Architecture
 ├── Model configuration
 ├── Rotary positional embeddings (RoPE)
 ├── Flash attention mechanism
 ├── Transformer blocks
 └── Complete model assembly
 
-Part 2: Training (3-4 hours)
+Part 2: Training
 ├── WikiText-2 dataset loading
 ├── Tokenization (GPT-2 tokenizer)
 ├── Training loop implementation
